@@ -4,7 +4,7 @@ A [Claude Code](https://claude.com/claude-code) skill that turns any product int
 
 You give it a product name (+ a product photo when you generate). It researches the product's real standout features on the web, then hands you two ready-to-paste prompts:
 
-1. **Poster prompt** (GPT Image 2.0) — a stylized 9:16 campaign poster where every word on the poster is locked to an "ONLY text allowed" list built from sourced, official claims. No invented "145G" weights, no fake "+6.5%" stats, no fabricated athlete signatures.
+1. **Poster prompt** (GPT Image 2.0) — a stylized 9:16 campaign poster where every word on the poster is locked to an "ONLY text allowed" list built from sourced, official claims.
 2. **Video prompt** (Google Omni Flash) — a frozen, calibrated editing prompt that animates the poster into a full ad. Fast-paced but never chaotic. The poster carries all the branding, so this prompt never changes per product.
 
 ## How it works
@@ -18,7 +18,7 @@ skill researches the product (official tech names, headline claims, tagline)
       ↓
 you get: poster prompt + video prompt + sources, saved to a .md file
       ↓
-generate poster (GPT Image 2.0, 9:16) → use it as Start frame (Google Omni Flash) → done
+generate poster (GPT Image 2.0, 9:16) → use it as reference (Google Omni Flash) → done
 ```
 
 Example spec callouts it produced for real products — all sourced, zero invented:
@@ -55,7 +55,7 @@ No scripts, no dependencies, no API keys — the skill is two markdown files.
 
 - Choose **with model** (attach a multi-angle face sheet as `@image2` to lock identity) or **product-only** (floating hero shot).
 - Attach a clean product photo as `@image1` when you generate the poster.
-- Generate the poster at 9:16, then drop it as the **Start frame** in Google Omni Flash with the video prompt (End frame empty). The ad inherits every bit of branding from the poster.
+- Generate the poster at 9:16, then drop it as the **reference** in Google Omni Flash with the video prompt. The ad inherits every bit of branding from the poster.
 - If the image model still sneaks extra text in, the skill includes a one-line "text-fix" edit pass — no regeneration needed.
 
 ## Why the text lock matters

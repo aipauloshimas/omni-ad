@@ -38,7 +38,7 @@ Copy the frozen video template byte-identical. No adaptation to the product — 
 
 ### 5. Deliver
 
-1. Chat: both prompts in copyable blocks + setup line (in your generation platform: GPT Image 2.0, references attached, 9:16 → generate poster; then Google Omni Flash, poster as Start frame, End frame empty) + sources.
+1. Chat: both prompts in copyable blocks + setup line (in your generation platform: GPT Image 2.0, references attached, 9:16 → generate poster; then Google Omni Flash, poster as reference) + sources.
 2. Save `omni-ad - {product}.md` in the session folder: prompts, features, sources, setup, and the text-fix second pass from templates.md.
 
 ## Final checklist (verify before delivering)
@@ -63,4 +63,4 @@ Copy the frozen video template byte-identical. No adaptation to the product — 
 | Poster generated with extra invented text | Run the text-fix second pass (templates.md §3), don't regenerate |
 | Ad too frantic | It used an uncalibrated prompt; the frozen template already fixes pacing |
 | Model's face drifts | `@image2` must be a multi-angle sheet, not a single photo |
-| Video in wrong aspect | Omni Flash inherits the start frame — the 9:16 clause in the poster prompt is what guarantees it |
+| Video in wrong aspect | Omni Flash inherits the reference poster — the 9:16 clause in the poster prompt is what guarantees it |
